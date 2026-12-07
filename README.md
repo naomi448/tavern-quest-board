@@ -8,6 +8,7 @@ A noticeboard nailed to the tavern wall — except the wall is a blockchain.
 
 - **Realm:** `gno.land/r/g13v0akxftts4jk0cq55ch4u6yp3hyzn89h4xv7j/questboard`
 - **Board (gnoweb):** https://latest.testnets.gno.land/r/g13v0akxftts4jk0cq55ch4u6yp3hyzn89h4xv7j/questboard
+- **Demo video (55 s, live loop recorded during the transactions):** https://www.youtube.com/watch?v=k-8FsrXKqwE
 - **Deploy transaction:** `EI3mikpsLVyNVhwrZ8u754sulg+a9AFXUYp1lKhvzrQ=` (height 1686344)
 
 Verified live loop (two different accounts, each step emitted its on-chain event):
